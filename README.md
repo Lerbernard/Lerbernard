@@ -1,6 +1,6 @@
 # Hi, I'm Lee 👋
 
-Software engineer in Fort Myers, FL. B.S. Software Engineering (FGCU, 2025) and M.S. Computer Science (FGCU, December 2026). Lab assistant in the college's VIPER Lab (VR/AR).
+Software engineer in Fort Myers, FL. B.S. Software Engineering (FGCU, 2025) and M.S. Computer Science (FGCU, December 2026).
 
 I like turning messy problems into clean code: full-stack web apps, AI assistants, games, and the occasional robot that plays chess.
 
